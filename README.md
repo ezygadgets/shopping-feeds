@@ -5,7 +5,7 @@ Builds one product feed per country website for **Microsoft Merchant Center**.
 The service reads each site's public product list (`https://<domain>/products.json`). Shopify already returns that list in the site's own language, with its translated links and its currency. Nothing else is needed: no Shopify keys, and nothing in Shopify is ever changed.
 
 ## Feed URLs
-`https://<render-url>/feeds/<cc>.tsv`, where `<cc>` is one of `nl be pt fr es ie de at dk se fi`.
+`https://<render-url>/feeds/<cc>.tsv`, where `<cc>` is one of `nl be pt fr es ie de at dk se fi it pl`.
 
 `/status` shows when each feed was last built, how many items it has, and any error.
 

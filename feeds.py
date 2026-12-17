@@ -30,6 +30,8 @@ COUNTRIES = {
     "dk": {"domain": "refurbphone.dk", "currency": "DKK", "service": "Gratis levering", "refurb": "Istandsat"},
     "se": {"domain": "refurbphone.se", "currency": "SEK", "service": "Fri frakt", "refurb": "Renoverad"},
     "fi": {"domain": "refurbphone.fi", "currency": "EUR", "service": "Ilmainen toimitus", "refurb": "Kunnostettu"},
+    "it": {"domain": "refurbphone.it", "currency": "EUR", "service": "Spedizione gratuita", "refurb": "Ricondizionato"},
+    "pl": {"domain": "refurbphone.pl", "currency": "PLN", "service": "Darmowa dostawa", "refurb": "Odnowiony"},
 }
 
 # Variant option names (in every site language) that hold the condition/grade.
@@ -37,10 +39,12 @@ COUNTRIES = {
 CONDITION_OPTIONS = {
     "conditie", "condition", "grade", "zustand", "stand", "tilstand", "estado", "état", "etat",
     "condição", "condição física", "condicao", "kunto", "skick", "staat",
+    "condizioni", "condizione", "stato", "stan",
 }
 # Words that already mean "refurbished"; if a title contains one, the suffix is not added twice.
 REFURB_WORDS = ("refurbished", "recondicionado", "reconditionné", "reacondicionado",
-                "generalüberholt", "istandsat", "renoverad", "kunnostettu")
+                "generalüberholt", "istandsat", "renoverad", "kunnostettu",
+                "ricondizionat", "odnowion")
 
 HEADER = [
     "id", "item_group_id", "title", "description", "link", "image_link",
